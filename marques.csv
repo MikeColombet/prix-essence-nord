@@ -568,7 +568,7 @@ station_id,marque
 13800009,Avia
 13800010,Total
 13800011,Auchan
-1380002,DATS 24
+1380002,Netto
 13850001,Intermarché
 13860001,Lidl
 13870001,Système U
@@ -605,7 +605,7 @@ station_id,marque
 1410001,Avia
 1410002,TotalEnergies
 14110002,Système U
-14110003,Total Access
+14110003,TotalEnergies
 14111001,Intermarché
 14112001,Carrefour
 14120001,Super U
@@ -900,7 +900,6 @@ station_id,marque
 17200003,Total
 17200006,Intermarché
 17200008,Total Access
-17200009,Total Access
 17201001,Picoty Atlantique Services
 17210004,KM488
 17210006,Avia
@@ -2254,6 +2253,7 @@ station_id,marque
 30100014,Total Access
 30100018,Esso
 30100019,Netto
+30100020,Carrefour
 30110003,Intermarché
 30110004,Netto
 30120002,Super U
@@ -2429,7 +2429,7 @@ station_id,marque
 31200008,Esso
 31200009,TotalEnergies
 3120001,Eni
-31200019,Esso
+31200019,Dyneff
 31200020,TotalEnergies
 31200022,Total Access
 31200023,Total Access
@@ -2448,7 +2448,7 @@ station_id,marque
 31220006,24/24
 31230003,Intermarché
 31230004,Total
-31240002,Elan
+31240002,TotalEnergies
 31240003,Intermarché
 31240004,Intermarché
 31250001,Total
@@ -2635,6 +2635,7 @@ station_id,marque
 32600001,Super U
 32600002,Carrefour Market
 3260001,Intermarché
+32700001,Chez JB
 32700002,Intermarché
 3270002,Carrefour Market
 32800001,E. Leclerc
@@ -3060,7 +3061,7 @@ station_id,marque
 35000020,TotalEnergies
 35000021,Total Access
 35000022,Total Access
-35000023,Total Access
+35000023,TotalEnergies
 35000024,Avia
 35000025,TotalEnergies
 3500003,TotalEnergies
@@ -3188,6 +3189,7 @@ station_id,marque
 35740001,Elan
 35743001,Carrefour
 35760002,E.Leclerc
+35760004,TotalEnergies
 35760007,Super U
 35770001,E. Leclerc
 35770002,Avia
@@ -3254,6 +3256,7 @@ station_id,marque
 37000014,Total
 37000015,TotalEnergies
 37000016,Carrefour Market
+3700002,TotalEnergies
 3700004,E. Leclerc
 37003001,E.Leclerc
 37100001,Auchan
@@ -3472,7 +3475,7 @@ station_id,marque
 38480005,Avia
 38480006,E. Leclerc
 38480007,Esso
-38480008,Elan
+38480008,TotalEnergies
 38490004,Intermarché
 38490005,Intermarché
 38490006,TotalEnergies
@@ -3827,7 +3830,7 @@ station_id,marque
 42120005,Intermarché
 42120006,Carrefour
 42130004,Intermarché
-42130006,Esso
+42130006,Avia
 42140001,TotalEnergies
 42140003,Intermarché
 42150001,Carrefour
@@ -4028,6 +4031,7 @@ station_id,marque
 44130004,TotalEnergies
 44140002,Intermarché
 44140004,Intermarché
+44140007,TotalEnergies
 44150001,Avia
 44150003,E.Leclerc
 44150004,Super U
@@ -4310,6 +4314,7 @@ station_id,marque
 46140003,Système U
 46140004,Aire C
 46150001,Spar
+46150002,Spar
 46160001,Total
 46170001,Spar
 46200001,Total Access
@@ -4616,7 +4621,7 @@ station_id,marque
 50190002,TotalEnergies
 50200001,Carrefour
 50200005,Intermarché
-50200008,Total
+50200008,TotalEnergies
 50200012,TotalEnergies
 50204001,E.Leclerc
 50220002,Carrefour
@@ -4626,7 +4631,7 @@ station_id,marque
 50240003,TotalEnergies
 50250002,Intermarché
 50250003,TotalEnergies
-50260001,Super U
+50260001,Système U
 50260003,Intermarché
 50260004,TotalEnergies
 50270002,Carrefour
@@ -4809,7 +4814,6 @@ station_id,marque
 5200005,Centre Auto Vianor
 5200007,Avia
 5200009,TotalEnergies
-52100003,Total
 52100008,Esso
 52100009,E.Leclerc
 52100010,Total
@@ -4820,7 +4824,7 @@ station_id,marque
 52100016,TotalEnergies
 52100018,Shell
 52100019,Shell
-52112001,C.c. Cora
+52112001,Carrefour
 52120002,Intermarché
 52120003,Esso
 52130003,Avia
@@ -4843,6 +4847,7 @@ station_id,marque
 52300003,Intermarché
 5230003,Intermarché
 5230007,Total Access
+5230008,Total Access
 52310001,Intermarché
 52330002,Avia
 52400001,Carrefour Market
@@ -4939,6 +4944,7 @@ station_id,marque
 54150004,Total
 54170001,Total
 54170004,Intermarché
+54182001,Carrefour
 54200005,Avia
 54200007,Carrefour
 54200008,Intermarché
@@ -4954,8 +4960,9 @@ station_id,marque
 54240002,Esso Express
 54250001,Supermarché Match
 54260003,Esso
-54270001,Cora
+54270001,Carrefour
 54270002,Esso Express
+54280003,Total Access
 54290001,Carrefour
 54300001,Carrefour
 54300002,Total
@@ -5260,7 +5267,7 @@ station_id,marque
 57290002,E.Leclerc
 57300002,Total
 57300005,TotalEnergies
-57303001,C. C. Cora
+57303001,Carrefour
 57310001,Match
 57310002,Intermarché
 57320004,Intermarché
@@ -5275,7 +5282,7 @@ station_id,marque
 57370008,Total
 57380002,Super U
 57380004,Aldi
-57400001,Cora
+57400001,Carrefour
 57400003,TotalEnergies
 57400005,Esso Express
 57400007,Avia
@@ -5297,7 +5304,7 @@ station_id,marque
 57580002,U
 57600002,Esso
 57600003,Esso
-57600005,Station-Service Cora
+57600005,Carrefour
 57600014,Super U
 57600015,TotalEnergies
 57620002,Intermarché
@@ -5536,7 +5543,7 @@ station_id,marque
 59400006,Carrefour
 59400007,TotalEnergies
 59400008,TotalEnergies
-59411001,C. C. Cora
+59411001,Carrefour
 59420002,Avia
 59430001,Carrefour
 59430002,Esso
@@ -5748,6 +5755,7 @@ station_id,marque
 60800008,E.Leclerc
 60800009,Monoprix
 60800010,Carrefour Market
+60840001,E.Leclerc
 60870002,Intermarché
 60870003,TotalEnergies
 61000002,Carrefour
@@ -5762,11 +5770,11 @@ station_id,marque
 61100007,Carrefour
 61100008,E.Leclerc
 61100010,Intermarché
-61100012,Total
+61100012,TotalEnergies
 6110002,Avia
 6110004,Esso Express
 6110006,E.Leclerc
-6110008,Independent
+6110008,La Roseraie
 6110009,Total
 6110010,Intermarché
 6110011,E.Leclerc
@@ -6107,6 +6115,7 @@ station_id,marque
 6300019,Avia
 63100007,E.Leclerc
 63100011,Intermarché
+63100013,Netto
 6310002,Total
 63110002,Station service Auchan
 63112001,Intermarché
@@ -6167,7 +6176,7 @@ station_id,marque
 63360001,Carrefour
 63360002,Total
 63360003,Intermarché
-63370001,Station essence de Cora
+63370001,Carrefour
 63380003,Auchan
 63390001,Carrefour Contact
 63400001,Esso
@@ -6615,7 +6624,6 @@ station_id,marque
 67520002,Intermarché
 67540001,Auchan
 67540003,Shell
-67540006,Shell
 67550003,TotalEnergies
 67560003,Auchan
 67570001,Eni
@@ -6644,6 +6652,7 @@ station_id,marque
 67700011,TotalEnergies
 67700012,TotalEnergies
 67700013,TotalEnergies
+6770002,Total Access
 67730001,E.Leclerc
 67760001,Super U
 67800001,Match
@@ -6703,7 +6712,7 @@ station_id,marque
 68180001,Esso Express
 68180002,E. Leclerc
 68190003,Auchan
-68200004,Cora
+68200004,Carrefour
 68200018,TotalEnergies
 68200019,Total Access
 68200020,Total
@@ -6719,7 +6728,7 @@ station_id,marque
 68250003,Intermarché
 68250004,Total Access
 68260001,E.Leclerc
-68270001,Station essence Carrefour
+68270001,Carrefour
 68270002,Esso
 68270003,Système U
 68290002,E.Leclerc
@@ -7684,7 +7693,6 @@ station_id,marque
 76450001,Carrefour
 76450003,TotalEnergies
 76460002,E.Leclerc
-76460003,TotalEnergies
 76480001,Total
 76480002,Intermarché
 76490002,Carrefour
@@ -7939,7 +7947,6 @@ station_id,marque
 7800003,Intermarché
 7800007,Netto
 7800008,Carrefour
-78100002,Total
 78110002,Esso
 78114001,Intermarché
 78120003,Carrefour
@@ -8195,7 +8202,7 @@ station_id,marque
 80200012,Esso
 80210001,Carrefour
 80210002,TotalEnergies
-80220001,Total
+80220001,TotalEnergies
 80220003,Intermarché
 80230002,Intermarché
 80230003,Carrefour
@@ -8339,7 +8346,7 @@ station_id,marque
 8170001,Carrefour
 8170005,TotalEnergies
 81710002,Total Access
-81800003,Elan
+81800003,Deldossi Carburants
 81800004,Intermarché
 81800006,Intermarché
 8190001,Total
@@ -8555,7 +8562,6 @@ station_id,marque
 83520001,Total
 83520002,Intermarché
 83550004,Intermarché
-83550005,Avia
 83550006,Esso
 83550007,Avia
 83560003,Garage Dervogne
@@ -9148,6 +9154,7 @@ station_id,marque
 89450002,Rousseau Carburant
 89470001,Carrefour
 89470004,Total Access
+89470005,TotalEnergies
 89500002,Intermarché
 89520001,Avia
 89520002,Total
